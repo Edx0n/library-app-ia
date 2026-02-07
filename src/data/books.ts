@@ -1,0 +1,78 @@
+import { Book } from "@/types/book";
+
+export const books: Book[] = [
+  {
+    id: "1",
+    title: "O Senhor dos Anéis",
+    author: "J.R.R. Tolkien",
+    price: 89.90,
+    category: "Fantasia",
+    description: "Uma épica jornada pela Terra-média para destruir o Um Anel.",
+    coverUrl: "https://covers.openlibrary.org/b/id/13911921-L.jpg",
+  },
+  {
+    id: "2",
+    title: "1984",
+    author: "George Orwell",
+    price: 45.00,
+    category: "Distopia",
+    description: "Um clássico sobre totalitarismo e vigilância.",
+    coverUrl: "https://covers.openlibrary.org/b/id/12054527-L.jpg",
+  },
+  {
+    id: "3",
+    title: "Harry Potter e a Pedra Filosofal",
+    author: "J.K. Rowling",
+    price: 39.90,
+    category: "Fantasia",
+    description: "O início da magia e das aventuras em Hogwarts.",
+    coverUrl: "https://covers.openlibrary.org/b/id/14656855-L.jpg",
+  },
+  {
+    id: "4",
+    title: "O Grande Gatsby",
+    author: "F. Scott Fitzgerald",
+    price: 35.50,
+    category: "Romance",
+    description: "Um retrato do sonho americano nos anos 20.",
+    coverUrl: "https://covers.openlibrary.org/b/id/14314120-L.jpg",
+  },
+  {
+    id: "5",
+    title: "Cem Anos de Solidão",
+    author: "Gabriel García Márquez",
+    price: 59.90,
+    category: "Realismo Mágico",
+    description: "A saga da família Buendía em Macondo.",
+    coverUrl: "https://covers.openlibrary.org/b/id/10096348-L.jpg",
+  },
+  {
+    id: "6",
+    title: "Dom Quixote",
+    author: "Miguel de Cervantes",
+    price: 69.00,
+    category: "Clássico",
+    description: "As aventuras do cavaleiro da triste figura.",
+    coverUrl: "https://covers.openlibrary.org/b/id/12137158-L.jpg",
+  },
+  {
+    id: "7",
+    title: "O Hobbit",
+    author: "J.R.R. Tolkien",
+    price: 42.00,
+    category: "Fantasia",
+    description: "A aventura de Bilbo Bolseiro antes do Senhor dos Anéis.",
+    coverUrl: "https://covers.openlibrary.org/b/id/12003329-L.jpg",
+  },
+  {
+    id: "8",
+    title: "Orgulho e Preconceito",
+    author: "Jane Austen",
+    price: 38.90,
+    category: "Romance",
+    description: "O clássico romance de Elizabeth Bennet e Mr. Darcy.",
+    coverUrl: "https://covers.openlibrary.org/b/id/12645114-L.jpg",
+  },
+];
+
+export const categories = ["Todos", "Fantasia", "Distopia", "Romance", "Realismo Mágico", "Clássico"];
