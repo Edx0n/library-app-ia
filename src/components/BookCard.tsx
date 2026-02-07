@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { Book } from "@/types/book";
 import { useCart } from "@/context/CartContext";
+import { useFavorites } from "@/context/FavoritesContext";
 
 interface BookCardProps {
   book: Book;
@@ -10,10 +11,19 @@ interface BookCardProps {
 
 export function BookCard({ book }: BookCardProps) {
   const { addToCart } = useCart();
+  const { toggleFavorite, isFavorite } = useFavorites();
+  const fav = isFavorite(book.id);
 
   return (
     <div className="group bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 border border-amber-100">
       <div className="relative h-64 bg-gradient-to-br from-amber-50 to-orange-100 overflow-hidden">
+        <button
+          onClick={() => toggleFavorite(book)}
+          className="absolute top-2 right-2 z-10 w-10 h-10 rounded-full bg-white/90 shadow-md flex items-center justify-center hover:bg-white transition-colors"
+          aria-label={fav ? "Remover dos favoritos" : "Adicionar aos favoritos"}
+        >
+          <span className="text-xl">{fav ? "❤️" : "🤍"}</span>
+        </button>
         <Image
           src={book.coverUrl}
           alt={book.title}

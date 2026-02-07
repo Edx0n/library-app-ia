@@ -2,9 +2,11 @@
 
 import Link from "next/link";
 import { useCart } from "@/context/CartContext";
+import { useFavorites } from "@/context/FavoritesContext";
 
 export function Header() {
   const { cartCount } = useCart();
+  const { favorites } = useFavorites();
 
   return (
     <header className="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-amber-100">
@@ -20,6 +22,24 @@ export function Header() {
               className="text-gray-600 hover:text-amber-600 font-medium transition-colors"
             >
               Início
+            </Link>
+            <Link
+              href="/sobre"
+              className="text-gray-600 hover:text-amber-600 font-medium transition-colors"
+            >
+              Sobre
+            </Link>
+            <Link
+              href="/favoritos"
+              className="flex items-center gap-1 text-gray-600 hover:text-amber-600 font-medium transition-colors"
+            >
+              <span>❤️</span>
+              <span>Favoritos</span>
+              {favorites.length > 0 && (
+                <span className="bg-amber-100 text-amber-600 px-2 py-0.5 rounded-full text-xs font-bold">
+                  {favorites.length}
+                </span>
+              )}
             </Link>
             <Link
               href="/cart"
